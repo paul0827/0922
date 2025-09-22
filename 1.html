@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FHIR 資料展示</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #f4f4f4;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+    <h1>FHIR 資料展示</h1>
+    
+    <!-- 顯示 Person 資源 -->
+    <div class="section">
+        <h2>Person 資源 (客戶)</h2>
+        <table>
+            <tr><th>Resource Type</th><td>Person</td></tr>
+            <tr><th>ID</th><td>1</td></tr>
+            <tr><th>Name</th><td>王小明</td></tr>
+            <tr><th>Email</th><td>ming@example.com</td></tr>
+            <tr><th>Phone</th><td>0912345678</td></tr>
+        </table>
+    </div>
+
+    <!-- 顯示 Basic 資源 (商品) -->
+    <div class="section">
+        <h2>Basic 資源 (商品)</h2>
+        <table>
+            <tr><th>Resource Type</th><td>Basic</td></tr>
+            <tr><th>ID</th><td>101</td></tr>
+            <tr><th>Code (商品名稱)</th><td>餅乾</td></tr>
+            <tr><th>Price</th><td>50 TWD</td></tr>
+        </table>
+
+        <table>
+            <tr><th>Resource Type</th><td>Basic</td></tr>
+            <tr><th>ID</th><td>102</td></tr>
+            <tr><th>Code (商品名稱)</th><td>果汁</td></tr>
+            <tr><th>Price</th><td>30 TWD</td></tr>
+        </table>
+    </div>
+
+    <!-- 顯示 Task 資源 (訂單) -->
+    <div class="section">
+        <h2>Task 資源 (訂單)</h2>
+        <table>
+            <tr><th>Resource Type</th><td>Task</td></tr>
+            <tr><th>ID</th><td>5001</td></tr>
+            <tr><th>Status</th><td>Requested</td></tr>
+            <tr><th>For (客戶)</th><td>Person/1</td></tr>
+            <tr><th>Authored On (訂單日期)</th><td>2025-09-21</td></tr>
+        </table>
+    </div>
+
+    <!-- 顯示 Task.input (訂單明細) -->
+    <div class="section">
+        <h2>Task.input (訂單明細)</h2>
+        <table>
+            <tr><th>Product ID</th><td>101 (餅乾)</td></tr>
+            <tr><th>Quantity</th><td>2</td></tr>
+        </table>
+
+        <table>
+            <tr><th>Product ID</th><td>102 (果汁)</td></tr>
+            <tr><th>Quantity</th><td>3</td></tr>
+        </table>
+    </div>
+    
+</body>
+</html>
